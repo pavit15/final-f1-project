@@ -1,0 +1,15 @@
+jobmanager.rpc.address: jobmanager
+
+taskmanager.numberOfTaskSlots: 4
+
+rest.port: 8081
+rest.bind-address: 0.0.0.0
+
+jobmanager.memory.process.size: 1600m
+taskmanager.memory.process.size: 1728m
+
+metrics.reporter.prom.factory.class: org.apache.flink.metrics.prometheus.PrometheusReporterFactory
+metrics.reporter.prom.port: 9249
+
+blob.server.port: 6124
+query.server.port: 6125
