@@ -1,14 +1,14 @@
-# Motorsports end to end data pipeline
-##  Table of Contents
+# Motorsports data pipeline
+##  Table of contents
 
-- [About the Project](#about-the-project)
-- [Project Features](#project-features)
+- [About the project](#about-the-project)
+- [Project features](#project-features)
 - [Architecture](#architecture)
-- [Tech Stack](#tech-stack)
-- [Setup & Installation](#setup--installation)
-- [Challenges & Learnings](#challenges--learnings)
+- [Tech stack](#tech-stack)
+- [Setup & installation](#setup--installation)
+- [Challenges & learnings](#challenges--learnings)
   
-## About the Project
+## About the project
 
 This project implements a **real-time data engineering pipeline** that simulates a Formula 1 racing environment by continuously streaming telemetry, weather, and pit stop data.
 
